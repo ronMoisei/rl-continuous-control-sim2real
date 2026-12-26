@@ -1,0 +1,43 @@
+Algorithm,Configuration,Seed,Mean_Return,Std_Return,Success_Rate
+SAC,Source -> Source,10,-0.357,0.190,1.0000
+SAC,Source -> Source,20,-0.459,0.556,0.9800
+SAC,Source -> Source,30,-0.473,0.275,1.0000
+SAC,Source -> Target (Zero-Shot),10,-0.579,0.789,0.9400
+SAC,Source -> Target (Zero-Shot),20,-0.490,0.557,0.9800
+SAC,Source -> Target (Zero-Shot),30,-0.691,0.796,0.9600
+SAC,Target -> Target (Oracle),10,-0.382,0.201,1.0000
+SAC,Target -> Target (Oracle),20,-0.394,0.276,1.0000
+SAC,Target -> Target (Oracle),30,-0.441,0.267,1.0000
+SAC,UDR -> Source,10,-0.381,0.210,1.0000
+SAC,UDR -> Source,20,-0.345,0.223,1.0000
+SAC,UDR -> Source,30,-0.414,0.241,1.0000
+SAC,UDR -> Target,10,-0.417,0.233,1.0000
+SAC,UDR -> Target,20,-0.375,0.245,1.0000
+SAC,UDR -> Target,30,-0.459,0.303,1.0000
+SAC,ADR -> Source,10,-0.640,1.027,0.9600
+SAC,ADR -> Source,20,-0.559,0.666,0.9600
+SAC,ADR -> Source,30,-0.556,0.650,0.9800
+SAC,ADR -> Target,10,-0.739,0.944,0.9200
+SAC,ADR -> Target,20,-0.576,0.581,1.0000
+SAC,ADR -> Target,30,-0.530,0.349,1.0000
+PPO,Source -> Source,10,-3.551,1.751,0.1600
+PPO,Source -> Source,20,-3.256,2.021,0.2400
+PPO,Source -> Source,30,-3.762,1.954,0.1800
+PPO,Source -> Target (Zero-Shot),10,-3.551,1.751,0.1600
+PPO,Source -> Target (Zero-Shot),20,-3.256,2.021,0.2400
+PPO,Source -> Target (Zero-Shot),30,-3.762,1.954,0.1800
+PPO,Target -> Target (Oracle),10,-3.551,1.751,0.1600
+PPO,Target -> Target (Oracle),20,-3.256,2.021,0.2400
+PPO,Target -> Target (Oracle),30,-3.762,1.954,0.1800
+PPO,UDR -> Source,10,-3.551,1.751,0.1600
+PPO,UDR -> Source,20,-3.256,2.021,0.2400
+PPO,UDR -> Source,30,-3.762,1.954,0.1800
+PPO,UDR -> Target,10,-3.551,1.751,0.1600
+PPO,UDR -> Target,20,-3.256,2.021,0.2400
+PPO,UDR -> Target,30,-3.762,1.954,0.1800
+PPO,ADR -> Source,10,-3.551,1.751,0.1600
+PPO,ADR -> Source,20,-3.256,2.021,0.2400
+PPO,ADR -> Source,30,-3.762,1.954,0.1800
+PPO,ADR -> Target,10,-3.551,1.751,0.1600
+PPO,ADR -> Target,20,-3.256,2.021,0.2400
+PPO,ADR -> Target,30,-3.762,1.954,0.1800

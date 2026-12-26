@@ -1,0 +1,5 @@
+algorithm,seeds,last100_mean,last100_std,peak100_mean,peak100_std
+reinforce_nobaseline,3,112.28,93.55,490.59,63.47
+reinforce_baseline20,3,279.49,87.79,454.87,129.76
+actor_critic,3,1651.31,66.78,1696.12,78.32
+ppo,3,1424.15,113.49,1453.72,131.70

@@ -1,0 +1,13 @@
+tag,algorithm,seed,time_min
+reinforce_nobaseline_seed10,reinforce_nobaseline,10,5.83
+reinforce_nobaseline_seed20,reinforce_nobaseline,20,3.19
+reinforce_nobaseline_seed30,reinforce_nobaseline,30,6.33
+reinforce_baseline20_seed10,reinforce_baseline20,10,9.17
+reinforce_baseline20_seed20,reinforce_baseline20,20,4.86
+reinforce_baseline20_seed30,reinforce_baseline20,30,7.98
+actor_critic_seed10,actor_critic,10,16.14
+actor_critic_seed20,actor_critic,20,9.41
+actor_critic_seed30,actor_critic,30,11.67
+ppo_seed10,ppo,10,5.68
+ppo_seed20,ppo,20,7.03
+ppo_seed30,ppo,30,6.19

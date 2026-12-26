@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Model checkpoints, evaluation blobs, and logs
+*.zip
+*.mdl
+*.pt
+*.pth
+*.pkl
+*.npz
+checkpoints/
+logs/
+
+# Custom panda-gym build artifacts (source remains tracked)
+part2/panda-gym/*.egg-info/
+part2/panda-gym/build/
